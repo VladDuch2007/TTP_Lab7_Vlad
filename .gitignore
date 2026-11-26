@@ -1,0 +1,17 @@
+.vs/
+.vscode/
+out/
+build/
+CMakeFiles/
+CMakeCache.txt
+vcpkg_installed/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.user
+*.log
+*.db
+*.csv
